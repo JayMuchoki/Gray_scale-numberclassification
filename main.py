@@ -12,7 +12,7 @@ app = FastAPI()
 
 # Define the path to your MNIST model and the class names
 # You will need to replace 'cifar_model.keras' with the name of your MNIST model file
-MODEL_PATH = 'mnist_cnn_model.keras'
+MODEL_PATH = 'best_model.h5'
 if not os.path.exists(MODEL_PATH):
     raise FileNotFoundError(f"Model file not found at: {MODEL_PATH}")
 
